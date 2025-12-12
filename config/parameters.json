@@ -1,0 +1,99 @@
+{
+  "classification": {
+    "year": 2023,
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2023-12-31"
+    },
+    "sampling": {
+      "num_training_samples": 50,
+      "num_validation_samples": 20,
+      "sampling_scale": 30,
+      "seed": 42
+    },
+    "random_forest": {
+      "num_trees": 50,
+      "variables_per_split": null,
+      "min_leaf_population": 1,
+      "bag_fraction": 0.5,
+      "seed": 42
+    },
+    "svm": {
+      "kernel_type": "RBF",
+      "gamma": 0.5,
+      "cost": 10
+    },
+    "export": {
+      "folder": "GEE_Guizhou_Results",
+      "scale": 30,
+      "crs": "EPSG:4326",
+      "max_pixels": 10000000000000
+    }
+  },
+  "terrain_stratification": {
+    "elevation_high": 1500,
+    "elevation_mid": 800,
+    "elevation_low": 0,
+    "labels": {
+      "high": "High Mountain (>1500m)",
+      "mid": "Mid Mountain (800-1500m)",
+      "low": "Low Mountain (<800m)"
+    }
+  },
+  "data_sources": {
+    "aef": {
+      "collection": "GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL",
+      "bands": ["A00", "A01", "A02", "...", "A63"],
+      "num_bands": 64
+    },
+    "sentinel2": {
+      "collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "bands": ["B2", "B3", "B4", "B8", "B11"],
+      "cloud_threshold": 30
+    },
+    "dynamic_world": {
+      "collection": "GOOGLE/DYNAMICWORLD/V1",
+      "band": "label",
+      "num_classes": 9
+    },
+    "dem": {
+      "collection": "USGS/SRTMGL1_003",
+      "band": "elevation"
+    }
+  },
+  "land_cover_classes": {
+    "0": "Water",
+    "1": "Trees",
+    "2": "Grass",
+    "3": "Flooded vegetation",
+    "4": "Crops",
+    "5": "Shrub & scrub",
+    "6": "Built area",
+    "7": "Bare ground",
+    "8": "Snow & ice"
+  },
+  "visualization": {
+    "rgb": {
+      "bands": ["B4", "B3", "B2"],
+      "min": 0,
+      "max": 3000,
+      "gamma": 1.4
+    },
+    "nir": {
+      "bands": ["B8", "B4", "B3"],
+      "min": 0,
+      "max": 3000,
+      "gamma": 1.2
+    },
+    "dem": {
+      "min": 0,
+      "max": 3000,
+      "palette": ["0000ff", "00ffff", "00ff00", "ffff00", "ff0000", "ffffff"]
+    },
+    "classification": {
+      "min": 0,
+      "max": 8,
+      "palette": ["419BDF", "397D49", "88B053", "7A87C6", "E49635", "DFC35A", "C4281B", "A59B8F", "B39FE1"]
+    }
+  }
+}

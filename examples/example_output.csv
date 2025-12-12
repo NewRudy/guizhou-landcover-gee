@@ -1,0 +1,9 @@
+method,accuracy,kappa,terrain,samples_train,samples_val
+AEF+RF,0.873,0.842,Overall,50,20
+S2+RF,0.821,0.784,Overall,50,20
+AEF,0.842,0.815,High,20,20
+S2,0.778,0.745,High,20,20
+AEF,0.869,0.841,Mid,20,20
+S2,0.815,0.782,Mid,20,20
+AEF,0.891,0.865,Low,20,20
+S2,0.847,0.818,Low,20,20

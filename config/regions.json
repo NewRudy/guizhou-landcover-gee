@@ -1,0 +1,64 @@
+{
+  "regions": {
+    "guiyang": {
+      "name": "Guiyang",
+      "name_cn": "贵阳市区",
+      "center": [106.63, 26.65],
+      "size": 0.3,
+      "bounds": [106.48, 26.5, 106.78, 26.8],
+      "terrain": "urban",
+      "elevation_range": [1000, 1500],
+      "description": "Provincial capital with mixed urban and suburban land use"
+    },
+    "qiandongnan": {
+      "name": "Qiandongnan",
+      "name_cn": "黔东南山区",
+      "center": [108.5, 26.5],
+      "size": 0.4,
+      "bounds": [108.3, 26.3, 108.7, 26.7],
+      "terrain": "mountains",
+      "elevation_range": [800, 2000],
+      "description": "Dense forest cover with steep mountainous terrain"
+    },
+    "qianxinan": {
+      "name": "Qianxinan",
+      "name_cn": "黔西南喀斯特",
+      "center": [104.9, 25.1],
+      "size": 0.4,
+      "bounds": [104.7, 24.9, 105.1, 25.3],
+      "terrain": "karst",
+      "elevation_range": [600, 1800],
+      "description": "Karst topography with fragmented landscapes"
+    },
+    "qianbei": {
+      "name": "Qianbei",
+      "name_cn": "黔北丘陵",
+      "center": [107.0, 28.0],
+      "size": 0.35,
+      "bounds": [106.825, 27.825, 107.175, 28.175],
+      "terrain": "hills",
+      "elevation_range": [700, 1400],
+      "description": "Rolling hills with agricultural land"
+    },
+    "qiannan": {
+      "name": "Qiannan",
+      "name_cn": "黔南中山",
+      "center": [107.2, 25.5],
+      "size": 0.35,
+      "bounds": [107.025, 25.325, 107.375, 25.675],
+      "terrain": "mid_elevation",
+      "elevation_range": [900, 1600],
+      "description": "Mid-elevation mountains with diverse vegetation"
+    }
+  },
+  "province": {
+    "name": "Guizhou",
+    "name_cn": "贵州省",
+    "bounds": [103.36, 24.37, 109.35, 29.13],
+    "area_km2": 176167,
+    "capital": "Guiyang",
+    "terrain_types": ["mountains", "hills", "karst", "basins"],
+    "elevation_range": [147, 2900],
+    "climate": "Subtropical monsoon"
+  }
+}
